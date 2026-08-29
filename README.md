@@ -59,12 +59,6 @@ Built output is written to the `builds/` folder.
 └─ pack-builder.json
 ```
 
-## References
-
-- https://github.com/DonBruce64/MinecraftTransportSimulator/wiki/Pack-Making-General-File-Structure
-- https://github.com/DonBruce64/MinecraftTransportSimulator/wiki/Pack-Compiling-for-1.16.5
-- https://github.com/DonBruce64/MinecraftTransportSimulator/wiki/Porting-Packs-to-1.21.1
-
 ## License
 
 This project is licensed under the GNU General Public License v3.0.
