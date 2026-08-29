@@ -1,0 +1,70 @@
+{
+  "decor": {
+    "type": "generic",
+    "width": 0.1319375,
+    "height": 1.0,
+    "depth": 0.1319375
+  },
+  "definitions": [
+    {
+      "subName": "",
+      "name": "EHZ-31",
+      "extraMaterialLists": [
+        []
+      ]
+    }
+  ],
+  "rendering": {
+    "animatedObjects": [
+      {
+        "objectName": "lightFlashL",
+        "animations": [
+          {
+            "animationType": "visibility",
+            "variable": "10_10_0_cycle",
+            "offset": 0.0
+          }
+        ]
+      },
+      {
+        "objectName": "lightFlashR",
+        "animations": [
+          {
+            "animationType": "visibility",
+            "variable": "0_10_10_cycle",
+            "offset": 0.0
+          }
+        ]
+      }
+    ],
+    "lightObjects": [
+      {
+        "objectName": "lightMain",
+        "emissive": true,
+        "variable": "redstone_active",
+        "color": "#CC0000",
+        "brightnessAnimations": [
+          {
+            "animationType": "visibility",
+            "variable": "redstone_active",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          }
+        ]
+      }
+    ],
+    "modelType": "obj"
+  },
+  "general": {
+    "name": "EHZ-31",
+    "description": "Polish crossing signal (ZWUS)",
+    "stackSize": 64,
+    "materialLists": [
+      [
+        "minecraft:iron_ingot:5"
+      ]
+    ],
+    "radarWidth": 0.0,
+    "radarRange": 0.0
+  }
+}

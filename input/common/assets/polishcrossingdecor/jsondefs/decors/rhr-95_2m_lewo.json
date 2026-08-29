@@ -23,11 +23,11 @@
             "animationType": "rotation",
             "variable": "redstone_active",
             "centerPoint": [-0.2234375,0.87156875,0.1108375],
-            "axis": [-89.0,0.0,0.0],
+            "axis": [-87.5,0.0,0.0],
             "offset": 0.0,
             "clampMin": 0.0,
             "clampMax": 0.0,
-            "duration": 280
+            "duration": 140
           }
         ]
       },
@@ -38,11 +38,11 @@
             "animationType": "rotation",
             "variable": "redstone_active",
             "centerPoint": [-0.2234375,0.87156875,0.1108375],
-            "axis": [-89.0,0.0,0.0],
+            "axis": [-87.5,0.0,0.0],
             "offset": 0.0,
             "clampMin": 0.0,
             "clampMax": 0.0,
-            "duration": 280
+            "duration": 140
           },
           {
             "animationType": "visibility",
@@ -62,11 +62,11 @@
             "animationType": "rotation",
             "variable": "redstone_active",
             "centerPoint": [-0.2234375,0.87156875,0.1108375],
-            "axis": [-89.0,0.0,0.0],
+            "axis": [-87.5,0.0,0.0],
             "offset": 0.0,
             "clampMin": 0.0,
             "clampMax": 0.0,
-            "duration": 280
+            "duration": 140
           }
         ]
       }
