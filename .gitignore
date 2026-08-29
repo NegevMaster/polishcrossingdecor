@@ -1,0 +1,3 @@
+builds/*.jar
+.pack-staging/
+input/base-jars/*.jar

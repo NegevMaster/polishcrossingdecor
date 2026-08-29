@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Validate all pack versions",
+      "type": "shell",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build-pack.ps1", "-ValidateOnly"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Build all pack versions",
+      "type": "shell",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build-pack.ps1"],
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

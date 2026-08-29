@@ -1,0 +1,8 @@
+{
+  "packId": "polishcrossingdecor",
+  "displayName": "Polish Crossing Decor (MTS/IV)",
+  "packVersion": "1.0.0",
+  "license": "GPL-3.0",
+  "description": "Adds Polish crossing gates and signals to Immersive Vehicles.",
+  "outputDirectory": "builds"
+}
