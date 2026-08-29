@@ -6,11 +6,9 @@ A Minecraft Transport Simulator / Immersive Vehicles content pack adding Polish 
 
 ### Gates
 - RHR-95
-- EEG-1
 
 ### Signals
 - SD-K2
-- EHZ-77 (planned)
 
 ## Included examples
 
