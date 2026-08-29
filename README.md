@@ -20,12 +20,6 @@ RHR-95:
 SD-K2:
 ![sd-k2_with_bell_single_track](https://github.com/gutekjj/polishcrossingdecor/blob/main/images/sd-k2_with_bell_single_track.png?raw=true "sd-k2_with_bell_single_track")
 
-## Supported versions
-
-- 1.12.2
-- 1.16.5
-- 1.21.1
-
 ## Build workflow
 
 This repository contains the pack-building script and source folders needed to generate the JAR packages for the supported Minecraft versions.
