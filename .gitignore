@@ -1,3 +1,24 @@
-builds/*.jar
+# Build output and staging
+builds/
 .pack-staging/
+
+# Local game/base assets that are usually downloaded separately
 input/base-jars/*.jar
+input/base-packs/**/*.jar
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.orig
+*.log
+
+# Optional local workspace files
+*.code-workspace
