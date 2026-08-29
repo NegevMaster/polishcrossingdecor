@@ -2,49 +2,23 @@
 builds/
 .pack-staging/
 
-# Binary JARs - local, not tracked
-# (Users should obtain base JARs separately or build from source)
+# Local game/base assets that are usually downloaded separately
 input/base-jars/*.jar
 input/base-packs/**/*.jar
 
-# VS Code
-# Tracked: tasks.json, launch.json, extensions.json (team config)
-# Ignored: personal settings and workspace files
-.vscode/settings.json
-.vscode/settings.json.local
-.vscode/**/*.code-workspace
-.vscode/.history/
-
-# IDE / Editor files
+# Editor / OS files
+.vscode/
 .idea/
-*.swp
-*.swo
-*~
-*.iml
-
-# OS files
 .DS_Store
 Thumbs.db
 __MACOSX/
-.AppleDouble/
-.LSOverride/
 
-# Temporary / backup files
+# Temporary files
 *.tmp
 *.bak
+*.swp
 *.orig
 *.log
 
-# Java / Minecraft related
-*.class
-.gradle/
-build/
-
-# Local cmd-launcher instance data (if created in workspace)
-.cmd-launcher-instance/
-
-# Miscellaneous
-.env
-.env.local
-
-
+# Optional local workspace files
+*.code-workspace
