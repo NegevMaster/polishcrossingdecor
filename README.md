@@ -50,7 +50,6 @@ Built output is written to the `builds/` folder.
 ├─ build-pack.ps1
 ├─ build-pack.json
 ├─ input/
-├─ old/
 ├─ builds/
 ├─ README.md
 ├─ .gitignore
