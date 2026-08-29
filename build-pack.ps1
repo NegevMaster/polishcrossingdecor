@@ -149,7 +149,7 @@ side="BOTH"
 
 function Get-AssetSource([string]$TargetVersion) {
     # Check common assets first (shared across versions)
-    $Common = Join-Path $Root "input\common\polishcrossingdecor"
+    $Common = Join-Path $Root "input\common\assets"
     if (Test-Path -LiteralPath $Common) { return $Common }
     # Fall back to version-specific folders if common is not available
     $Modern = Join-Path $Root ("input\assets\{0}" -f $TargetVersion)
