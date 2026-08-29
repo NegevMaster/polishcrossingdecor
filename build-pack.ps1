@@ -233,6 +233,9 @@ function Build-Version([string]$TargetVersion) {
         Copy-AuthoringFolder (Join-Path $CommonSource $Folder) $Destination
         Copy-AuthoringFolder (Join-Path $VersionSource $Folder) $Destination
     }
+    # Copy META-INF from authoring folders (meta-inf) and legacy folders
+    Copy-DirectoryContents (Join-Path $CommonSource 'meta-inf') (Join-Path $Stage 'META-INF')
+    Copy-DirectoryContents (Join-Path $VersionSource 'meta-inf') (Join-Path $Stage 'META-INF')
     Copy-DirectoryContents (Join-Path $CommonSource 'META-INF') (Join-Path $Stage 'META-INF')
     Copy-DirectoryContents (Join-Path $VersionSource 'META-INF') (Join-Path $Stage 'META-INF')
     Copy-DirectoryContents (Join-Path $CommonSource 'root') $Stage
