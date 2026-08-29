@@ -50,7 +50,6 @@ Built output is written to the `builds/` folder.
 ├─ build-pack.ps1
 ├─ build-pack.json
 ├─ input/
-├─ old/
 ├─ builds/
 ├─ README.md
 ├─ .gitignore
@@ -58,12 +57,6 @@ Built output is written to the `builds/` folder.
 ├─ LICENSE
 └─ pack-builder.json
 ```
-
-## References
-
-- https://github.com/DonBruce64/MinecraftTransportSimulator/wiki/Pack-Making-General-File-Structure
-- https://github.com/DonBruce64/MinecraftTransportSimulator/wiki/Pack-Compiling-for-1.16.5
-- https://github.com/DonBruce64/MinecraftTransportSimulator/wiki/Porting-Packs-to-1.21.1
 
 ## License
 
