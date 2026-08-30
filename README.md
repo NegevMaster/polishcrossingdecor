@@ -7,7 +7,7 @@ A Minecraft Transport Simulator / Immersive Vehicles content pack adding Polish 
 Polish Crossing Decor is available on:
 
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/polish-crossing-decor-iv)
-* [Modrinth](https://modrinth.com/project/polish-crossing-decor-iv) (Coming Soon)
+* [Modrinth](https://modrinth.com/project/polish-crossing-decor-iv)
 
 ## Added decor
 
@@ -18,6 +18,7 @@ Polish Crossing Decor is available on:
 ### Signals
 
 * SD-K2
+* EHZ-31
 
 ## Build workflow
 
