@@ -10,16 +10,6 @@ A Minecraft Transport Simulator / Immersive Vehicles content pack adding Polish 
 ### Signals
 - SD-K2
 
-## Included examples
-
-### Gates
-RHR-95:
-![rhr-95_2m_lewo](https://github.com/gutekjj/polishcrossingdecor/blob/main/images/rhr-95_2m_lewo.png?raw=true "rhr-95_2m_lewo")
-
-### Signals
-SD-K2:
-![sd-k2_with_bell_single_track](https://github.com/gutekjj/polishcrossingdecor/blob/main/images/sd-k2_with_bell_single_track.png?raw=true "sd-k2_with_bell_single_track")
-
 ## Build workflow
 
 This repository contains the pack-building script and source folders needed to generate the JAR packages for the supported Minecraft versions.
