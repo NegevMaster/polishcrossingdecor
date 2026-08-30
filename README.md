@@ -2,13 +2,22 @@
 
 A Minecraft Transport Simulator / Immersive Vehicles content pack adding Polish railway crossing decor, including gates and signals.
 
+## Download
+
+Polish Crossing Decor is available on:
+
+* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/polish-crossing-decor-iv)
+* [Modrinth](https://modrinth.com/project/polish-crossing-decor-iv) (Coming Soon)
+
 ## Added decor
 
 ### Gates
-- RHR-95
+
+* RHR-95
 
 ### Signals
-- SD-K2
+
+* SD-K2
 
 ## Build workflow
 
