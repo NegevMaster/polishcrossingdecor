@@ -1,7 +1,9 @@
 # Polish Crossing Decor
 
 A Minecraft Transport Simulator / Immersive Vehicles content pack adding Polish railway crossing decor, including gates and signals.
-
+***
+## <span style="color:#E03E2D;">This mod will no longer be updated!</span>
+***
 ## Download
 
 Polish Crossing Decor is available on:
